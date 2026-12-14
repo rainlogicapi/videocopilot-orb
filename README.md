@@ -66,3 +66,4 @@ Yes. Add as many Orb scene layers as needed and toggle each panel instance to co
 Videocopilot Orb is a plugin developed by Video Copilot and requires Adobe After Effects. Video Copilot and After Effects are trademarks of their respective owners.
 
 <!-- m:54798c9697 -->
+
